@@ -76,7 +76,7 @@ Main subsystems include:
 </div>
 
 <div align="center">
-  <img src="./assets/General/smarthome_isometric.png" width="320px" alt="UNIT SmartHome assembled">
+  <img src="assets\assembly_animation.gif" width="320px" alt="UNIT SmartHome assembled">
   <p><i>SmartHome structure, fully assembled and closed</i></p>
 </div>
 
