@@ -82,6 +82,8 @@ Main subsystems include:
 
 See **[2. Components](2.-Components.md)** for the full bill of materials, **[3. How to Build It](3.-How-to-Build-It.md)** for the assembly guide, and **[5. Getting Started](5.-Getting_Started.md)** for firmware upload, app pairing, and Offline mode.
 
+> **Note:** The firmware and connections shown in this guide are a reference configuration. You can develop your own code and modify the connections to suit your needs, always verifying the polarity and voltage levels of each module before powering on.
+
 ## License
 
 All hardware and documentation in this project are licensed under the **MIT License**.
